@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cardápio do Treme Treme</title>
+<meta name="description" content="Petiscos, hambúrguer, caipirinha, jambu, drinks e cerveja gelada. Cardápio completo com preços.">
+<meta name="theme-color" content="#b02020">
+<meta property="og:title" content="Cardápio do Treme Treme">
+<meta property="og:description" content="Petiscos, hambúrguer, caipirinha, jambu, drinks e cerveja gelada. Cardápio completo com preços.">
+<link rel="icon" href="img/icone.png">
+<link rel="preload" href="fonts/knewave-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+  <a class="marca" href="index.html"><img src="img/letreiro.svg" alt="Buteco Treme Treme, início" width="118" height="86"></a>
+  <nav aria-label="Principal">
+    <a href="cardapio.html" aria-current="page">Cardápio</a>
+    <a href="historia.html">História</a>
+    <a href="index.html#onde">Onde fica</a>
+  </nav>
+  <svg class="linha" aria-hidden="true"></svg>
+</header>
+<main id="conteudo">
+<section class="faixa verm abre">
+  <h1>Cardápio</h1>
+  <label class="busca" for="busca">Procurar no cardápio<input id="busca" type="search" placeholder="jambu, queijo, limão" autocomplete="off"></label>
+</section>
+<nav class="abas" aria-label="Partes do cardápio"></nav>
+<div class="faixa" id="lista"><noscript>Ative o JavaScript para ver o cardápio.</noscript></div>
+</main>
+<footer class="rodape">
+  <a class="marca" href="index.html"><img src="img/letreiro.svg" alt="Buteco Treme Treme" width="210" height="153"></a>
+  <ul>
+    <li><strong>Rua Arnaldo Quintela, 31</strong></li>
+    <li>Botafogo, Rio de Janeiro</li>
+    <li>CEP 22280-070</li>
+    <li><a href="https://maps.app.goo.gl/mTyGtygTAgNb9uGT9" target="_blank" rel="noopener">Abrir no Google Maps</a></li>
+  </ul>
+  <ul>
+    <li><a href="https://www.instagram.com/butecotremetreme" target="_blank" rel="noopener">Instagram @butecotremetreme</a></li>
+    <li><a href="https://www.facebook.com/BarNazareno" target="_blank" rel="noopener">Facebook /BarNazareno</a></li>
+    <li><a href="mailto:nt.eireli@hotmail.com">nt.eireli@hotmail.com</a></li>
+  </ul>
+  <div class="fim">
+    <span>A saideira dos demais, desde 2018. Beba com moderação. Bebida alcoólica é proibida para menores de 18 anos.</span>
+    <button class="freio" type="button">Puxar o freio: parar a tremida</button>
+  </div>
+</footer>
+<dialog aria-label="Detalhe do item"><img src="img/letreiro.svg" alt=""><div><h3></h3><p></p><b></b><button class="botao" type="button">Fechar</button></div></dialog>
+<script src="js/cardapio.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
